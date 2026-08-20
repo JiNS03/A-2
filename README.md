@@ -44,7 +44,7 @@ pip install google-genai python-dotenv requests
 (`.env.example` 파일을 복사해서 값만 채워도 됩니다.)
 
 ```
-GEMINI_API_KEY="발급받은_제미나이_키"
+GEMINI_API_KEY="발급받은_Gemini_키"
 KAKAO_REST_API_KEY="발급받은_카카오_키"
 ```
 
@@ -60,13 +60,13 @@ KAKAO_REST_API_KEY="발급받은_카카오_키"
 
 ```bash
 # macOS/Linux (현재 터미널 세션에만 적용)
-export GEMINI_API_KEY="발급받은_제미나이_키"
+export GEMINI_API_KEY="발급받은_Gemini_키"
 export KAKAO_REST_API_KEY="발급받은_카카오_키"
 ```
 
 ```powershell
 # Windows PowerShell (현재 세션에만 적용)
-$env:GEMINI_API_KEY="발급받은_제미나이_키"
+$env:GEMINI_API_KEY="발급받은_Gemini_키"
 $env:KAKAO_REST_API_KEY="발급받은_카카오_키"
 ```
 
